@@ -1,0 +1,1 @@
+import{a as s}from"./utils.js-LS_SVgox.js";for(let i of Object.keys(inject_swagtail_kit.js))for(let t of inject_swagtail_kit.js[i])s(t.src,t.id);
