@@ -14,6 +14,9 @@ folium.Marker(JMA, popup="JMA Wireless Dome", tooltip="JMA", icon=folium.Icon(co
 folium.Marker(HINDS, popup="iSchool", tooltip="Hinds Hall", icon=folium.Icon(color="blue")
 ).add_to(m1)
 
+path = [ JMA, HINDS ] 
+folium.PolyLine(path, color="green", weight=2.5, opacity=0.7).add_to(m1)
+
 st.write('### Folium Map And Data')
 st_data = sf.st_folium(m1, width=725)
 st.write(st_data)
